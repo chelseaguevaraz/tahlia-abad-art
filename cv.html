@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<!-- DEVELOPER: Chelsea Guevara, IS117-003, Fall 2026 -->
+<html lang="en" class="h-100">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Curriculum vitae for artist Tahlia Abad: education, experience and skills.">
+  <title>CV | Tahlia Abad Art</title>
+  <!-- Bootstrap 5 -->
+  <link href="styles/bootstrap.min.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+  <!-- Site styles -->
+  <link href="styles/style.css" rel="stylesheet"><link rel="icon" type="image/png" href="images/logo.png">
+</head>
+<body class="d-flex flex-column h-100">
+
+  <!--  HEADER + NAVIGATION (same on every page)  -->
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg navbar-dark py-3">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="index.html"><img src="images/logo.png" alt="Tahlia Abad logo" class="brand-logo"><span class="brand-name">Tahlia Abad</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">About Me</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="about.html">About Me</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item active" aria-current="page" href="cv.html">CV</a></li>
+              <li><a class="dropdown-item" href="exhibitions.html">Exhibitions</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Contact</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="contact.html">Contact</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="commissions.html">Commissions</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="flex-shrink-0">
+    <!--  INTERIOR TEMPLATE: title bar + sidebar + content  -->
+    <section class="page-title-bar">
+      <div class="container">
+        <h1>CV</h1>
+        <p>Education, experience and skills</p>
+      </div>
+    </section>
+
+    <div class="container my-5">
+      <div class="row g-4">
+        <aside class="col-lg-3">
+          <div class="sidebar">
+            <h2>On This Page</h2>
+            <ul class="list-group">
+              <li class="list-group-item"><a href="#education">Education</a></li>
+              <li class="list-group-item"><a href="#experience">Experience</a></li>
+              <li class="list-group-item"><a href="#skills">Skills</a></li>
+              <li class="list-group-item"><a href="about.html">Back to About Me</a></li>
+              <li class="list-group-item"><a href="exhibitions.html">Exhibitions</a></li>
+            </ul>
+          </div>
+        </aside>
+        <div class="col-lg-9">
+          <div class="content-panel">
+            <p class="lead">A quick summary of my training, experience and skills.</p>
+
+            <h2 id="education" class="mt-4">Education</h2>
+            <div class="timeline-item">
+              <h3>Bachelor of Fine Arts, Savannah College of Art and Design</h3>
+              <div class="when">2020 – 2024</div>
+              <p class="mb-0">Concentration in Concept Art and Publication, Minor in Printmaking. Graduated Magna Cum Laude (3.9 GPA).</p>
+            </div>
+
+            <h2 id="experience" class="mt-4">Experience</h2>
+            <div class="timeline-item">
+              <h3>Freelance Illustrator</h3>
+              <div class="when">2021 – Present</div>
+              <p class="mb-0">Collaborate with clients to understand their vision, develop mood boards and deliver polished final artwork using Adobe Creative Suite and Procreate. Manage contracts, pricing, invoicing and client relations.</p>
+            </div>
+            <div class="timeline-item">
+              <h3>Independent Study, SCAD Print Studio</h3>
+              <div class="when">2024</div>
+              <p class="mb-0">Self-managed a project from concept development and ideation to technical print execution, with regular mentorship sessions with Curtis Bartone. Developed intaglio, screen printing, relief and lithography techniques while applying a strong understanding of composition, color, texture and paper and fabric choice.</p>
+            </div>
+            <div class="timeline-item">
+              <h3>Assistant Printer, SCAD Print Studio</h3>
+              <div class="when">2024</div>
+              <p class="mb-0">Worked closely with Greg Eltringham to shoot experimental pronto plates and achieve optimal results. Prepared materials, mixed inks, tore paper and maintained consistency across multiple prints.</p>
+            </div>
+
+            <h2 id="skills" class="mt-4">Skills</h2>
+            <div class="timeline-item">
+              <h3>Printmaking</h3>
+              <p class="mb-0">Lithography, relief, intaglio and screen printing. Print and production knowledge.</p>
+            </div>
+            <div class="timeline-item">
+              <h3>Design and Software</h3>
+              <p class="mb-0">Procreate, Adobe Creative Suite and Microsoft Office. Mockups and templates, typography and layouts.</p>
+            </div>
+            <div class="timeline-item">
+              <h3>Working Style</h3>
+              <p class="mb-0">Collaborative, adaptable, detail oriented, highly organized and highly productive.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!--  STICKY FOOTER (same on every page)  -->
+  <footer class="site-footer footer mt-auto py-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 text-center">
+      <span>&copy; 2026 Chelsea Guevara. Artwork &copy; Tahlia Abad.</span>
+      <span><a href="terms.html">Terms of Service</a> &nbsp;|&nbsp; <a href="privacy.html">Privacy Statement</a></span>
+    </div>
+  </footer>
+
+  <script src="scripts/bootstrap.bundle.min.js"></script>
+</body>
+</html>

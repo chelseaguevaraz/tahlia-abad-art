@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<!-- DEVELOPER: Chelsea Guevara, IS117-003, Fall 2026 -->
+<html lang="en" class="h-100">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio of original artwork by Tahlia Abad, organized by style.">
+  <title>Portfolio | Tahlia Abad Art</title>
+  <!-- Bootstrap 5 -->
+  <link href="styles/bootstrap.min.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+  <!-- Site styles -->
+  <link href="styles/style.css" rel="stylesheet"><link rel="icon" type="image/png" href="images/logo.png">
+</head>
+<body class="d-flex flex-column h-100">
+
+  <!--  HEADER + NAVIGATION (same on every page)  -->
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg navbar-dark py-3">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="index.html"><img src="images/logo.png" alt="Tahlia Abad logo" class="brand-logo"><span class="brand-name">Tahlia Abad</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="portfolio.html">Portfolio</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">About Me</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="about.html">About Me</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="cv.html">CV</a></li>
+              <li><a class="dropdown-item" href="exhibitions.html">Exhibitions</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Contact</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="contact.html">Contact</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="commissions.html">Commissions</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="flex-shrink-0">
+    <!--  INTERIOR TEMPLATE: title bar + sidebar + content  -->
+    <section class="page-title-bar">
+      <div class="container">
+        <h1>Portfolio</h1>
+        <p>Selected works, organized by style</p>
+      </div>
+    </section>
+
+    <div class="container my-5">
+      <div class="row g-4">
+        <aside class="col-lg-3">
+          <div class="sidebar">
+            <h2>Browse by Style</h2>
+            <ul class="list-group">
+              <li class="list-group-item"><a href="#printmaking">Printmaking</a></li>
+              <li class="list-group-item"><a href="#cuban-kitchen">Cuban Kitchen</a></li>
+              <li class="list-group-item"><a href="#characters">Characters</a></li>
+              <li class="list-group-item"><a href="#florals">Florals</a></li>
+              <li class="list-group-item"><a href="shop.html">Buy a Piece</a></li>
+              <li class="list-group-item"><a href="commissions.html">Commission a Piece</a></li>
+            </ul>
+          </div>
+        </aside>
+        <div class="col-lg-9">
+          <div class="content-panel">
+            <p class="lead">My work moves between hand-pulled prints and bold digital illustration. Here's a look at each side.</p>
+
+            <h2 id="printmaking" class="mt-4">Printmaking</h2>
+            <p>Lithography, intaglio and relief prints made in the studio.</p>
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4 mb-5">
+                <div class="col">
+                  <div class="card art-card">
+                    <img src="images/AlexanderInk2023DoNotGoGentle.jpeg" class="card-img-top" alt="Black and white lithograph of a winding snake with bared fangs, its body partly decayed to show ribs and spine, surrounded by spider lilies, dragonflies and ink splatters">
+                    <div class="card-body">
+                      <h4 class="card-title h5">Do Not Go Gentle</h4>
+                      <p class="card-text small">Lithograph, 11" x 18". Shown in the 'Alexander Ink' group exhibition, Savannah.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col">
+                  <div class="card art-card">
+                    <img src="images/art-TillDeathDoWePart-Lithograph.jpeg" class="card-img-top" alt="Lithograph of a furry rat and its skeleton curving toward each other in a circle, surrounded by small flowers and leaves">
+                    <div class="card-body">
+                      <h4 class="card-title h5">Till Death Do We Part</h4>
+                      <p class="card-text small">Lithograph, 5" x 5". Shown at the Wasteland Exhibition, Gallery 521, Savannah.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col">
+                  <div class="card art-card">
+                    <img src="images/art-cafe-print.jpeg" class="card-img-top" alt="Wood block print of a moka pot pouring coffee beside a Café Cubano can, a bag of Varadero sugar and scattered coffee beans">
+                    <div class="card-body">
+                      <h4 class="card-title h5">Café</h4>
+                      <p class="card-text small">Laser-cut wood block, 24" x 24". Shown at the 12th Kochi International Exhibition of Prints.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col">
+                  <div class="card art-card">
+                    <img src="images/art-20.jpeg" class="card-img-top" alt="Black and white intaglio print of a three-horned rhinoceros beetle viewed from above on a textured gray background">
+                    <div class="card-body">
+                      <h4 class="card-title h5">Beetle</h4>
+                      <p class="card-text small">Intaglio print. A rhinoceros beetle drawn straight into the plate.</p>
+                    </div>
+                  </div>
+                </div>
+            </div>
+
+            <h2 id="cuban-kitchen">Cuban Kitchen</h2>
+            <p>Illustrations celebrating the coffee and home cooking I grew up with.</p>
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4 mb-5">
+                <div class="col">
+                  <div class="card art-card">
+                    <img src="images/art-10.jpg" class="card-img-top" alt="Illustration of a silver moka pot pouring a winding stream of coffee beside a Café Cubano can, a bag of Varadero sugar and coffee beans on a tan background">
+                    <div class="card-body">
+                      <h4 class="card-title h5">Café Cubano</h4>
+                      <p class="card-text small">Digital illustration. The design behind the Café wood block print.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col">
+                  <div class="card art-card">
+                    <img src="images/art-11.jpg" class="card-img-top" alt="Illustration of stew ingredients: cubed beef, a potato, green pepper, garlic, olives, onion, bay leaves, tomato paste, a sazón packet and a carton of beef broth">
+                    <div class="card-body">
+                      <h4 class="card-title h5">Carne con Papas</h4>
+                      <p class="card-text small">Digital illustration. Everything that goes into the pot.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col">
+                  <div class="card art-card">
+                    <img src="images/art-14.jpg" class="card-img-top" alt="Illustration of ingredients: chicken drumsticks, grains of rice, a lime, cilantro, garlic, onion, a potato, a sazón packet and a carton of chicken stock">
+                    <div class="card-body">
+                      <h4 class="card-title h5">Arroz con Pollo</h4>
+                      <p class="card-text small">Digital illustration. A family classic, laid out ingredient by ingredient.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col">
+                  <div class="card art-card">
+                    <img src="images/art-17.JPG" class="card-img-top" alt="Illustration of a gray moka pot pouring a swirling river of coffee decorated with gold stars">
+                    <div class="card-body">
+                      <h4 class="card-title h5">Cafecito</h4>
+                      <p class="card-text small">Digital illustration. Coffee as a swirl of comfort.</p>
+                    </div>
+                  </div>
+                </div>
+            </div>
+
+            <h2 id="characters">Characters</h2>
+            <p>Playful, odd little characters with a lot of personality.</p>
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4 mb-5">
+                <div class="col">
+                  <div class="card art-card">
+                    <img src="images/art-18.JPG" class="card-img-top" alt="Illustration of a red fish with long legs, striped socks and navy boots saying HUH?! in a speech bubble on a blue background">
+                    <div class="card-body">
+                      <h4 class="card-title h5">HUH?!</h4>
+                      <p class="card-text small">Digital illustration. A fish out of water, literally.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col">
+                  <div class="card art-card">
+                    <img src="images/art-12.JPG" class="card-img-top" alt="Blue line drawing of a fish with long legs and boots saying HUH?! in a speech bubble">
+                    <div class="card-body">
+                      <h4 class="card-title h5">HUH?! (Line Art)</h4>
+                      <p class="card-text small">Digital line drawing. The sketch behind the finished piece.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col">
+                  <div class="card art-card">
+                    <img src="images/art-16.jpg" class="card-img-top" alt="Illustration of a blue and white fish sliced cleanly in two, the halves floating apart on a jagged red shape surrounded by yellow stars">
+                    <div class="card-body">
+                      <h4 class="card-title h5">Split</h4>
+                      <p class="card-text small">Digital illustration. Bold color and a clean cut.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col">
+                  <div class="card art-card">
+                    <img src="images/art-21.jpeg" class="card-img-top" alt="Illustration of a blue fish with X eyes and a bite taken out of its tail, stuck on a fork">
+                    <div class="card-body">
+                      <h4 class="card-title h5">One Bite</h4>
+                      <p class="card-text small">Digital illustration. Dinner, with a sense of humor.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col">
+                  <div class="card art-card">
+                    <img src="images/art-comissions.jpg" class="card-img-top" alt="Illustration of a black rabbit with pink ears sleeping curled up on a pale blue full moon against a dark night sky">
+                    <div class="card-body">
+                      <h4 class="card-title h5">Moon Rabbit</h4>
+                      <p class="card-text small">Digital illustration. A quiet night's sleep on the moon.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col">
+                  <div class="card art-card">
+                    <img src="images/art-19.jpg" class="card-img-top" alt="Chalk-style illustration of the Google logo drawn as a colorful hopscotch grid on a black chalkboard, surrounded by childlike doodles of a cat, dog, rainbow, house, flowers, stars and stick figures">
+                    <div class="card-body">
+                      <h4 class="card-title h5">Chalk Doodle</h4>
+                      <p class="card-text small">Digital illustration. Playground chalk drawings, all grown up.</p>
+                    </div>
+                  </div>
+                </div>
+            </div>
+
+            <h2 id="florals">Florals</h2>
+            <p>Flowers drawn with weight, droop and personality.</p>
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4">
+                <div class="col">
+                  <div class="card art-card">
+                    <img src="images/art-13.jpg" class="card-img-top" alt="Illustration of a drooping blue-violet flower with a green stem and leaf on a black background">
+                    <div class="card-body">
+                      <h4 class="card-title h5">Bloom in the Dark</h4>
+                      <p class="card-text small">Digital illustration. Soft texture against deep black.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col">
+                  <div class="card art-card">
+                    <img src="images/art-15.jpg" class="card-img-top" alt="Illustration of purple flowers with yellow stamens spilling out of a round orange two-handled vase">
+                    <div class="card-body">
+                      <h4 class="card-title h5">Purple Bouquet</h4>
+                      <p class="card-text small">Digital illustration. Flowers that refuse to stay in the vase.</p>
+                    </div>
+                  </div>
+                </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!--  STICKY FOOTER (same on every page)  -->
+  <footer class="site-footer footer mt-auto py-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 text-center">
+      <span>&copy; 2026 Chelsea Guevara. Artwork &copy; Tahlia Abad.</span>
+      <span><a href="terms.html">Terms of Service</a> &nbsp;|&nbsp; <a href="privacy.html">Privacy Statement</a></span>
+    </div>
+  </footer>
+
+  <script src="scripts/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,231 @@
+/* DEVELOPER: Chelsea Guevara, IS117-003, Fall 2026 */
+
+/* ---------- Colors and fonts ---------- */
+:root {
+  --plum: #4a0d3a;
+  --plum-dark: #2e0824;
+  --clay: #c97a5a;
+  --cream: #f8f1e7;
+  --ink: #2b2228;
+  --muted: #6d5f68;
+}
+
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  color: var(--ink);
+  background-color: var(--cream);
+  font-size: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
+  line-height: 1.65;
+}
+
+h1, h2, h3, h4, .brand-name {
+  font-family: "Playfair Display", Georgia, serif;
+  color: var(--plum);
+}
+
+h1 { font-size: clamp(2rem, 1.5rem + 2.5vw, 3.25rem); }
+h2 { font-size: clamp(1.6rem, 1.3rem + 1.5vw, 2.4rem); }
+
+a { color: var(--plum); }
+a:hover { color: var(--clay); }
+
+/* ---------- Header + navigation ---------- */
+.site-header { background-color: var(--plum); }
+
+.site-header .navbar-brand .brand-name {
+  color: var(--cream);
+  font-size: clamp(1.4rem, 1.2rem + 1vw, 1.9rem);
+}
+
+.brand-logo {
+  width: 68px;
+  height: 68px;
+  clip-path: circle(42%);
+}
+
+.site-header .nav-link {
+  color: var(--cream);
+  font-weight: 500;
+  padding-left: 0.9rem !important;
+  padding-right: 0.9rem !important;
+}
+
+.site-header .nav-link:hover,
+.site-header .nav-link:focus,
+.site-header .nav-link.active {
+  color: var(--clay);
+}
+
+.site-header .dropdown-menu {
+  border: none;
+  border-radius: 0.5rem;
+  box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.15);
+}
+
+.site-header .dropdown-item:active { background-color: var(--plum); }
+
+/* ---------- Buttons ---------- */
+.btn-plum {
+  background-color: var(--plum);
+  border-color: var(--plum);
+  color: #fff;
+}
+.btn-plum:hover, .btn-plum:focus {
+  background-color: var(--clay);
+  border-color: var(--clay);
+  color: #fff;
+}
+.btn-outline-plum {
+  border-color: var(--plum);
+  color: var(--plum);
+}
+.btn-outline-plum:hover {
+  background-color: var(--plum);
+  color: #fff;
+}
+
+/* ---------- HOMEPAGE template ---------- */
+.hero-carousel .carousel-item img {
+  height: clamp(280px, 55vw, 620px);
+  object-fit: cover;
+}
+
+.hero-carousel .carousel-item img.hero-top {
+  object-position: center 22%;
+}
+
+.hero-carousel .carousel-caption {
+  background: rgba(46, 8, 36, 0.72);
+  border-radius: 0.75rem;
+  padding: 1.25rem 1.5rem;
+  bottom: 2.5rem;
+}
+
+.hero-carousel .carousel-caption h2 { color: #fff; }
+
+.intro-band {
+  background-color: #fff;
+  padding: 3.5rem 0;
+}
+
+.feature-card {
+  border: none;
+  border-radius: 0.75rem;
+  overflow: hidden;
+  box-shadow: 0 0.25rem 1rem rgba(74, 13, 58, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0.75rem 1.75rem rgba(74, 13, 58, 0.18);
+}
+
+.feature-card .card-img-top {
+  aspect-ratio: 3 / 2;
+  object-fit: contain;
+  background-color: #000000;
+}
+
+/* ---------- INTERIOR template ---------- */
+.page-title-bar {
+  background-color: var(--plum-dark);
+  padding: 2.5rem 0;
+}
+
+.page-title-bar h1 { color: var(--cream); margin: 0; }
+.page-title-bar p { color: #e6d6dd; margin: 0.25rem 0 0; }
+
+.sidebar {
+  background-color: #fff;
+  border-left: 4px solid var(--clay);
+  border-radius: 0.5rem;
+  padding: 1.5rem;
+}
+
+.sidebar h2 { font-size: 1.3rem; }
+
+.sidebar .list-group-item {
+  background: transparent;
+  border: none;
+  padding: 0.4rem 0;
+}
+
+.content-panel {
+  background-color: #fff;
+  border-radius: 0.5rem;
+  padding: clamp(1.25rem, 1rem + 2vw, 2.5rem);
+}
+
+.art-card {
+  border: none;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  height: 100%;
+  background-color: var(--cream);
+  box-shadow: 0 0.25rem 1rem rgba(74, 13, 58, 0.08);
+}
+
+.art-card .card-img-top {
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+  background-color: var(--cream);
+  padding: 1rem;
+}
+
+.price { color: var(--clay); font-weight: 600; font-size: 1.15rem; }
+
+.timeline-item {
+  border-left: 3px solid var(--clay);
+  padding: 0 0 1.25rem 1.25rem;
+}
+
+.timeline-item h3 { font-size: 1.15rem; margin-bottom: 0.15rem; }
+.timeline-item .when { color: var(--muted); font-size: 0.95rem; }
+
+/* ---------- CONTACT template ---------- */
+.contact-hero {
+  background: linear-gradient(120deg, var(--plum) 0%, var(--plum-dark) 100%);
+  color: var(--cream);
+  padding: 3rem 0 6rem;
+}
+
+.contact-hero h1 { color: var(--cream); }
+
+.form-card {
+  margin-top: -4rem;
+  border: none;
+  border-radius: 0.75rem;
+  box-shadow: 0 0.75rem 2rem rgba(0, 0, 0, 0.12);
+}
+
+.form-label { font-weight: 500; }
+
+.form-control:focus, .form-select:focus {
+  border-color: var(--clay);
+  box-shadow: 0 0 0 0.2rem rgba(201, 122, 90, 0.25);
+}
+
+.info-card {
+  background-color: var(--plum);
+  color: var(--cream);
+  border: none;
+  border-radius: 0.75rem;
+}
+
+.info-card h2 { color: var(--cream); font-size: 1.4rem; }
+.info-card a { color: #f3c9a8; }
+
+/* ---------- Sticky footer ---------- */
+.site-footer {
+  background-color: var(--plum-dark);
+  color: #e6d6dd;
+  font-size: 0.95rem;
+}
+
+.site-footer a {
+  color: #f3c9a8;
+  text-decoration: underline;
+}
+
+.site-footer a:hover { color: #fff; }

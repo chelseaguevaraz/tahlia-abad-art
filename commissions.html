@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<!-- DEVELOPER: Chelsea Guevara, IS117-003, Fall 2026 -->
+<html lang="en" class="h-100">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Request a custom artwork commission from Tahlia Abad.">
+  <title>Commissions | Tahlia Abad Art</title>
+  <!-- Bootstrap 5 -->
+  <link href="styles/bootstrap.min.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+  <!-- Site styles -->
+  <link href="styles/style.css" rel="stylesheet"><link rel="icon" type="image/png" href="images/logo.png">
+</head>
+<body class="d-flex flex-column h-100">
+
+  <!--  HEADER + NAVIGATION (same on every page)  -->
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg navbar-dark py-3">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="index.html"><img src="images/logo.png" alt="Tahlia Abad logo" class="brand-logo"><span class="brand-name">Tahlia Abad</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">About Me</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="about.html">About Me</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="cv.html">CV</a></li>
+              <li><a class="dropdown-item" href="exhibitions.html">Exhibitions</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Contact</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="contact.html">Contact</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item active" aria-current="page" href="commissions.html">Commissions</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="flex-shrink-0">
+    <!--  CONTACT TEMPLATE: banner + form card + info card  -->
+    <section class="contact-hero">
+      <div class="container">
+        <h1>Commissions</h1>
+        <p class="lead mb-0">Want a one-of-a-kind piece? Tell me about your idea.</p>
+      </div>
+    </section>
+
+    <div class="container mb-5">
+      <div class="row g-4">
+        <div class="col-lg-8">
+          <div class="card form-card p-4 p-md-5">
+            <h2 class="h3">What I Accept</h2>
+            <ul>
+              <li><strong>Custom illustrations</strong> in my style: playful characters, food and florals</li>
+              <li><strong>Cartoon portraits</strong> of you, your family or your pet, like the one in my logo</li>
+              <li><strong>Gift pieces</strong> inspired by a person, place, memory or family recipe</li>
+            </ul>
+            <p>Commissions usually take 3 to 6 weeks, depending on size. Fill out the form and I'll reply with a quote.</p>
+            <hr class="my-4">
+            <form class="needs-validation" novalidate>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="c-name" class="form-label">Name</label>
+                  <input type="text" class="form-control" id="c-name" required>
+                  <div class="invalid-feedback">Please enter your name.</div>
+                </div>
+                <div class="col-md-6">
+                  <label for="c-email" class="form-label">Email</label>
+                  <input type="email" class="form-control" id="c-email" required>
+                  <div class="invalid-feedback">Please enter a valid email.</div>
+                </div>
+                <div class="col-md-6">
+                  <label for="c-type" class="form-label">Type of Piece</label>
+                  <select class="form-select" id="c-type" required>
+                    <option value="">Choose one...</option>
+                    <option>Digital illustration</option>
+                    <option>Cartoon portrait</option>
+                    <option>Hand-pulled print</option>
+                    <option>Not sure yet</option>
+                  </select>
+                  <div class="invalid-feedback">Please choose a type.</div>
+                </div>
+                <div class="col-md-6">
+                  <label for="c-size" class="form-label">Approximate Size</label>
+                  <select class="form-select" id="c-size">
+                    <option>Small (up to 12 x 12 in)</option>
+                    <option>Medium (up to 24 x 24 in)</option>
+                    <option>Large (over 24 x 24 in)</option>
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <label for="c-budget" class="form-label">Budget</label>
+                  <select class="form-select" id="c-budget">
+                    <option>Under $200</option>
+                    <option>$200 to $500</option>
+                    <option>$500 or more</option>
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <label for="c-date" class="form-label">Needed By (optional)</label>
+                  <input type="date" class="form-control" id="c-date">
+                </div>
+                <div class="col-12">
+                  <label for="c-idea" class="form-label">Describe Your Idea</label>
+                  <textarea class="form-control" id="c-idea" rows="5" required></textarea>
+                  <div class="invalid-feedback">Please describe your idea.</div>
+                </div>
+                <div class="col-12">
+                  <button type="submit" class="btn btn-plum btn-lg">Submit Inquiry</button>
+                </div>
+              </div>
+              <div class="alert alert-success mt-4 d-none form-success" role="alert">Thank you! Your commission inquiry was sent. I'll reply with a quote soon.</div>
+            </form>
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <div class="card info-card p-4 mt-lg-0">
+            <!-- Tahlia's business email and Instagram -->
+            <h2>Other Ways to Reach Me</h2>
+            <p class="mb-1"><strong>Email</strong></p>
+            <p><a href="mailto:tahliaabad@gmail.com">tahliaabad@gmail.com</a></p>
+            <p class="mb-1"><strong>Instagram</strong></p>
+            <p><a href="https://www.instagram.com/tahlia.abad/" target="_blank" rel="noopener">@tahlia.abad</a></p>
+            <p class="mb-0">I usually reply within 2 to 3 business days.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!--  STICKY FOOTER (same on every page)  -->
+  <footer class="site-footer footer mt-auto py-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 text-center">
+      <span>&copy; 2026 Chelsea Guevara. Artwork &copy; Tahlia Abad.</span>
+      <span><a href="terms.html">Terms of Service</a> &nbsp;|&nbsp; <a href="privacy.html">Privacy Statement</a></span>
+    </div>
+  </footer>
+
+  <script src="scripts/bootstrap.bundle.min.js"></script>
+  <script src="scripts/forms.js"></script>
+</body>
+</html>

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<!-- DEVELOPER: Chelsea Guevara, IS117-003, Fall 2026 -->
+<html lang="en" class="h-100">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tahlia Abad is a printmaker and illustrator creating bold, colorful prints, illustrations and commissions.">
+  <title>Home | Tahlia Abad Art</title>
+  <!-- Bootstrap 5 -->
+  <link href="styles/bootstrap.min.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+  <!-- Site styles -->
+  <link href="styles/style.css" rel="stylesheet"><link rel="icon" type="image/png" href="images/logo.png">
+</head>
+<body class="d-flex flex-column h-100">
+
+  <!--  HEADER + NAVIGATION (same on every page)  -->
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg navbar-dark py-3">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="index.html"><img src="images/logo.png" alt="Tahlia Abad logo" class="brand-logo"><span class="brand-name">Tahlia Abad</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">About Me</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="about.html">About Me</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="cv.html">CV</a></li>
+              <li><a class="dropdown-item" href="exhibitions.html">Exhibitions</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Contact</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="contact.html">Contact</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="commissions.html">Commissions</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="flex-shrink-0">
+    <!--  HOMEPAGE TEMPLATE: carousel + intro + cards  -->
+    <div id="heroCarousel" class="carousel slide hero-carousel" data-bs-ride="carousel">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="images/art-19.jpg" class="d-block w-100" alt="Chalk-style Google Doodle with each letter in a bright neon box like a hopscotch grid, surrounded by childlike doodles of a cat, dog, rainbow, house, flowers, stars, a rocket and stick-figure friends on a black chalkboard background by Tahlia Abad">
+          <div class="carousel-caption">
+            <h2>Color That Tells a Story</h2>
+            <p class="mb-0">Prints and illustrations by artist Tahlia Abad.</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="images/art-16.jpg" class="d-block w-100" alt="Illustration of a blue and white fish sliced cleanly in two, with the halves floating apart against a jagged red-orange shape, surrounded by yellow stars">
+          <div class="carousel-caption">
+            <h2>New Work Available</h2>
+            <p class="mb-0"><a class="btn btn-plum btn-sm mt-2" href="shop.html">Visit the Shop</a></p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="images/art-18.JPG" class="d-block w-100 hero-top" alt="Illustration of a red fish with long legs, striped socks and navy boots, saying 'HUH?!' in a speech bubble on a blue background">
+          <div class="carousel-caption">
+            <h2>Made Just for You</h2>
+            <p class="mb-0"><a class="btn btn-plum btn-sm mt-2" href="commissions.html">Request a Commission</a></p>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+
+    <section class="intro-band">
+      <div class="container">
+        <div class="row justify-content-center text-center">
+          <div class="col-lg-8">
+            <h1>Hi, I'm Tahlia Abad</h1>
+            <p class="lead">I'm an artist who works in bold color, layered texture and movement. Every piece starts with a feeling and ends as something you can live with on your wall. Look around, find a piece you love, or ask me to create one just for you.</p>
+            <a href="about.html" class="btn btn-outline-plum mt-2">More About Me</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container py-5">
+      <h2 class="text-center mb-4">Explore</h2>
+      <div class="row row-cols-1 row-cols-md-3 g-4">
+        <div class="col">
+          <div class="card feature-card h-100">
+            <img src="images/art-10.jpg" class="card-img-top" alt="Colorful illustration of Cuban coffee essentials: a silver moka pot pouring a winding stream of coffee, a yellow and red Café Cubano can with its lid off, a blue bag of Varadero sugar and scattered coffee beans on a tan background">
+            <div class="card-body d-flex flex-column">
+              <h3 class="card-title h4">Portfolio</h3>
+              <p class="card-text">Browse my work by style, from hand-pulled prints to bold digital illustration.</p>
+              <a href="portfolio.html" class="btn btn-plum mt-auto align-self-start">View Portfolio</a>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card feature-card h-100">
+            <img src="images/art-20.jpeg" class="card-img-top" alt="Black and white print of a rhinoceros beetle with three curved horns, with a textured gray background">
+            <div class="card-body d-flex flex-column">
+              <h3 class="card-title h4">Shop</h3>
+              <p class="card-text">Original prints and art prints with sizes and prices listed, ready to ship.</p>
+              <a href="shop.html" class="btn btn-plum mt-auto align-self-start">Shop Art</a>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card feature-card h-100">
+            <img src="images/art-comissions.jpg" class="card-img-top" alt="Illustration of a black rabbit sleeping curled up on a pale blue full moon">
+            <div class="card-body d-flex flex-column">
+              <h3 class="card-title h4">Commissions</h3>
+              <p class="card-text">Have something special in mind? Tell me your idea and we'll create it together.</p>
+              <a href="commissions.html" class="btn btn-plum mt-auto align-self-start">Inquire</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!--  STICKY FOOTER (same on every page)  -->
+  <footer class="site-footer footer mt-auto py-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 text-center">
+      <span>&copy; 2026 Chelsea Guevara. Artwork &copy; Tahlia Abad.</span>
+      <span><a href="terms.html">Terms of Service</a> &nbsp;|&nbsp; <a href="privacy.html">Privacy Statement</a></span>
+    </div>
+  </footer>
+
+  <script src="scripts/bootstrap.bundle.min.js"></script>
+</body>
+</html>
